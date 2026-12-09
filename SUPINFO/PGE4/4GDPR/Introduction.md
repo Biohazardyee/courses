@@ -431,3 +431,13 @@ Si votre entreprise est hors UE, le RGPD s'applique si vous traitez les données
 | L'enquete de police sur un trafic de stup                                                    | Hors RGPD                      | Article 2 du RGPD    |
 | La caméra d'un particulier qui filme son jardin et une partie de la rue                      | RGPD                           |                      |
 | Le babyphone caméra qui filme la nourrice pendant que les parents sont au cinéma             | RGPD                           |                      |
+
+| Situation                                                                                          | Réponse                                                                                                                          | Article                       |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| Un site allemand vend un produit à un client au Mexique                                            | **RGPD : établissement**. Le responsable est établi dans l'UE, donc le RGPD s'applique, peu importe où se trouve le client       | Art. 3.1                      |
+| Un site américain en français, prix en euros, livraison en France                                  | **RGPD : ciblage**. La langue, la monnaie et la livraison montrent qu'il vise des personnes qui se trouvent dans l'UE            | Art. 3.2.a + considérant 23   |
+| Une boutique singapourienne (anglais, dollars, aucune livraison en Europe) visitée par un Français | **Hors RGPD**. Le simple fait que le site soit accessible depuis l'UE ne suffit pas : il n'y a aucun ciblage                     | Art. 3.2.a + considérant 23   |
+| Un site thaïlandais dépose un cookie publicitaire pour profiler les internautes situés en France   | **RGPD : ciblage (suivi du comportement)**. Le profilage de personnes situées dans l'UE suffit à appliquer le RGPD               | Art. 3.2.b + considérant 24   |
+| Aéroport de Paris propose sa newsletter à un Australien qui se connecte au Wi-Fi à Roissy          | **RGPD : établissement**. ADP est établi en France, et la nationalité de la personne n'a aucune importance                       | Art. 3.1 + considérant 14     |
+| Un site indien, hébergé sur un serveur à Strasbourg, vend à un client au Brésil                    | **Hors RGPD : client hors UE**. Un serveur n'est pas un « établissement » du responsable, et le site ne cible personne dans l'UE | Art. 3.1 et 3.2 *a contrario* |
+
