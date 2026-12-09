@@ -334,4 +334,56 @@ Indices: art. 4.11 et 9.2.a (consentement) ; art. 83 (sanctions) ; l'article 42 
 | **Ce que voulaient les États (Conseil)** | Un consentement seulement **« univoque »**, l'explicite étant réservé aux données sensibles                                                                                                                                                             | Des amendes plus basses : jusqu'à **2 % du CA mondial** ou **1 M€**                                                                                                                                  | Une clause allégée, pour préserver leurs coopérations de renseignement et de police avec les États-Unis                                                                                                                                                                                                                                                      |
 | **Ce qui a été retenu**                  | **Art. 4.11** : consentement « libre, spécifique, éclairé et univoque », par une déclaration ou un **acte positif clair**. **Art. 9.2.a** : pour les données sensibles (santé, religion, opinions politiques…), le consentement doit être **explicite** | **Art. 83** : deux niveaux, jusqu'à **10 M€ ou 2 %** et jusqu'à **20 M€ ou 4 %** du CA mondial, le montant le plus élevé s'appliquant. L'amende doit être « effective, proportionnée et dissuasive » | **Art. 48** : la décision d'un tribunal ou d'une autorité d'un pays tiers n'est reconnue que si elle repose sur un **accord international** (traité d'entraide judiciaire). L'autorisation préalable de l'autorité de protection disparaît                                                                                                                   |
 | **Ce que ça change aujourd'hui**         | Fin des cases pré-cochées et du « qui ne dit mot consent ». Les données sensibles exigent un accord exprès                                                                                                                                              | Des amendes enfin dissuasives : 50 M€ contre Google (CNIL, 2019), 746 M€ contre Amazon (2021), 1,2 Md€ contre Meta (2023)                                                                            | Une entreprise ne peut pas livrer des données européennes à une autorité américaine sur simple demande. Mais les conflits avec le droit américain persistent (CLOUD Act de 2018, invalidation du Privacy Shield en 2020)                                                                                                                                     |
+<br>
 
+Le RGPD est adopté le 27 avril en 2016 et entré en vigueur le 24 mai 2016. Un délai de deux ans est prévu pour permettre aux entreprises de se mettre en conformité.
+
+
+### Définitions 
+
+- Donnée à caractère personnel : information reliée à une personne
+- Traitement : opération faites sur une donnée afin de la transformer
+- Profilage : suivre une suite d'opération afin de voir leurs performances
+- Pseudonymistation : Mettre un pseudonyme à une entité afin de l'anonymiser
+- Responsable du traitement : Entité responsable du traitement
+
+- Sous-traitant : Entité tierce qui s'occupe de la réalisation du traitement
+- Destinataire : Entité à destination de l'element
+- Tiers : Entité externe à l'élement de base
+- Consentement : Volonté claire et explicite de réaliser une action
+- Violation de données : Usage, accès ou connaissance de données qui devrait rester secrète
+
+#### Dans le RGPD 
+
+- Donnée à caractère personnel : toute information se rapportant à une personne physique identifiée ou identifiable
+
+- Traitement : toute opération ou tout ensemble d'opérations effectuées ou non à l'aide de procédés automatisés et appliquées à des données ou des ensembles de données à caractère personnel.
+
+- Profilage : toute forme de traitement automatisé de données à caractère personnel consistant à utiliser ces données à caractère personnel pour évaluer certains aspects personnels relatifs à une personne physique
+
+- Pseudonymistation : le traitement de données à caractère personnel de telle façon que celles-ci ne puissent plus être attribuées à une personne concernée précise sans avoir recours à des informations supplémentaires
+
+- Responsable du traitement : la personne physique ou morale, l'autorité publique, le service ou un autre organisme qui, seul ou conjointement avec d'autres, détermine les finalités et les moyens du traitement
+
+- Sous-traitant : la personne physique ou morale, l'autorité publique, le service ou un autre organisme qui traite des données à caractère personnel pour le compte du responsable du traitement
+
+- Destinataire : la personne physique ou morale, l'autorité publique, le service ou tout autre organisme qui reçoit communication de données à caractère personnel, qu'il s'agisse ou non d'un tiers. 
+
+- Consentement : de la personne concernée, toute manifestation de volonté, libre, spécifique, éclairée et univoque par laquelle la personne concernée accepte, par une déclaration ou par un acte positif clair, que des données à caractère personnel la concernant fassent l'objet d'un traitement
+
+- Violation de données : à caractère personnel, une violation de la sécurité entraînant, de manière accidentelle ou illicite, la destruction, la perte, l'altération, la divulgation non autorisée de données à caractère personnel transmises, conservées ou traitées d'une autre manière, ou l'accès non autorisé à de telles données;
+
+| mot                                                                               | definition                   | mot clé                                                                                  |
+| --------------------------------------------------------------------------------- | ---------------------------- | ---------------------------------------------------------------------------------------- |
+| LivrEat                                                                           | Responsable de traitement    | Elle collecte nom, adresse, téléphone                                                    |
+| le nom, l'adresse et le téléphone                                                 | Donnée à caractère personnel | des étudiants inscrits                                                                   |
+| Etudiants inscrits                                                                | personnes concernées         | inscrits, leurs informations                                                             |
+| enregistre chaque commande, la conserve, puis la supprime au bout de 3 ans        | Traitement                   | enregistre puis conserve puis supprime                                                   |
+| CloudNet                                                                          | sous-traitant                | les données sont hébergées par  CloudNet                                                 |
+| Les restaurants partenaires                                                       | Destinataire                 | reçoivent les informations                                                               |
+| coche une case                                                                    | consentement                 | non précochéé pour recevoir                                                              |
+| un algorithme analyse ses habitudes pour prédire ce qu'il aura envie de commander | Profilage                    | analyse et predit                                                                        |
+| remplace le nom par un identifiant aléatoire                                      | anonymisation                | remplace le nom par un identifiant aléatoire et garde une table de correspondance à part |
+| le nombre total de commandes par ville, sans aucun identifiant                    | Traitement                   | sans aucun identifiant, nombre total de commande                                         |
+| pirate                                                                            | tiers                        |                                                                                          |
+| copie 2000 adresses                                                               | Violation de données         | copie des adresses                                                                       |
