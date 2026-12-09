@@ -369,6 +369,8 @@ Le RGPD est adopté le 27 avril en 2016 et entré en vigueur le 24 mai 2016. Un 
 
 - Destinataire : la personne physique ou morale, l'autorité publique, le service ou tout autre organisme qui reçoit communication de données à caractère personnel, qu'il s'agisse ou non d'un tiers. 
 
+- Tiers : une personne physique ou morale, une autorité publique, un service ou un organisme autre que la personne concernée, le responsable du traitement, le sous-traitant et les personnes qui, placées sous l'autorité directe du responsable du traitement ou du sous-traitant, sont autorisées à traiter les données à caractère personnel;
+
 - Consentement : de la personne concernée, toute manifestation de volonté, libre, spécifique, éclairée et univoque par laquelle la personne concernée accepte, par une déclaration ou par un acte positif clair, que des données à caractère personnel la concernant fassent l'objet d'un traitement
 
 - Violation de données : à caractère personnel, une violation de la sécurité entraînant, de manière accidentelle ou illicite, la destruction, la perte, l'altération, la divulgation non autorisée de données à caractère personnel transmises, conservées ou traitées d'une autre manière, ou l'accès non autorisé à de telles données;
@@ -384,6 +386,48 @@ Le RGPD est adopté le 27 avril en 2016 et entré en vigueur le 24 mai 2016. Un 
 | coche une case                                                                    | consentement                 | non précochéé pour recevoir                                                              |
 | un algorithme analyse ses habitudes pour prédire ce qu'il aura envie de commander | Profilage                    | analyse et predit                                                                        |
 | remplace le nom par un identifiant aléatoire                                      | anonymisation                | remplace le nom par un identifiant aléatoire et garde une table de correspondance à part |
-| le nombre total de commandes par ville, sans aucun identifiant                    | Traitement                   | sans aucun identifiant, nombre total de commande                                         |
+| le nombre total de commandes par ville, sans aucun identifiant                    | Données anonymes             | sans aucun identifiant, nombre total de commande                                         |
 | pirate                                                                            | tiers                        |                                                                                          |
 | copie 2000 adresses                                                               | Violation de données         | copie des adresses                                                                       |
+
+
+## Champ d'application 
+
+Le champ d'application permet de savoir quand un texte est applicable.
+
+Le RGPD a un champs d'application matériel et un champ d'application territorial.
+
+### Champ d'application 
+
+Definit dans l'article 2 du RGPD.
+
+L'ensemble des traitements de données à carctère personnel effectué en tout ou en partie par des moyens informatiques et s'applique aussi aux traitements non-automatisé s'il sont contenues ou destinée à figurer dans un fichier c'est-à-dire un ensemble structuré.
+
+#### Champ d'application materielle
+
+Article 2 
+
+Le present réglement ne s'applique pas au traitement de données à caractère personnel effectué : 
+  - dans le cadre d'une activité qui ne relève pas du champ d'application du droit de l'union
+  - par les états membre dans le cadre d'activités qui relèvent du champ d'application du chapitre 2 du titre V du traité sur l'Union européenne
+  - par une personne physique dans le cadre d'une activité strictement personnelle ou domestique
+  - par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d'enquetes et de poursuites en la matiere ou d'execution de sanctions pénales
+
+#### Champ d'application territorial
+
+- Le RGPD s'applique au traitement de données effectué par une responsable ou un sous-traitant établi dans l'UE, que le traitement lui meme ait lieu ou non dans l'UE.
+- Le RGPD s'applique à un responsable ou sous-traitant établi hors de l'UE si ses activités de traitement visent des personnes se trouvant sur le territoire de l'Union.
+
+Si votre entreprise est hors UE, le RGPD s'applique si vous traitez les données de personnes dans l'UE et que le traitement est lié à une de ces deux activités :
+- l'offre de biens ou de services : proposer des produits ou services à ces personnes, qu'un paiement soit exigé ou non
+- le suivi du comportement : suivre le comportement de ces personnes dans la mesure où ce comportement a lieu au sein de l'UE.
+
+
+| Situation                                                                                    | Réponses                       | Article votre source |
+| -------------------------------------------------------------------------------------------- | ------------------------------ | -------------------- |
+| Le calendrier des anniversaires de la famille, accroché dans la cuisine                      | Hors RGPD, usage domestique    | Article 2 du RGPD    |
+| Une liste papier de clients, classée par nom dans une armoire du bureau                      | RGPD                           |                      |
+| Les notes d'un commercial sur un bloc-notes, prises au fil des appels, sans aucun classement | Hors RGPD pas de données perso |                      |
+| L'enquete de police sur un trafic de stup                                                    | Hors RGPD                      | Article 2 du RGPD    |
+| La caméra d'un particulier qui filme son jardin et une partie de la rue                      | RGPD                           |                      |
+| Le babyphone caméra qui filme la nourrice pendant que les parents sont au cinéma             | RGPD                           |                      |
