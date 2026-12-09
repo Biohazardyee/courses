@@ -1,0 +1,278 @@
+ # 4GDPR - Introduction
+
+Définition du droit : Ensemble des règles qui régissent la conduite de l'homme en société, les rapports sociaux. (É. Littré)
+
+Le droit est-il juste ? 
+
+Le droit s'adapte à la personne, en se basant sur le passé, présent de la personne. Surtout en droit pénal. Circonstances attenuantes ou aggravantes. Ca permet de reparrer
+
+L’État de droit :  « État dans lequel les normes juridiques sont hiérarchisées de telle sorte que sa puissance s’en trouve limitée » (H. Kelsen)
+
+Ce qu'il qualifie l'état de droit est la hiérachisation des normes, l'égalité des citoyens et la séparation des pouvoirs (executif, legislatif, judiciaire)
+
+L'inverse est un état autoritaire, ou un etat de police
+
+## Hiérarchie des normes
+
+La hiérarchie des normes implique que chaque norme juridique est rédigée sur le fondement d’un droit qui lui est supérieur, chaque norme prévoyant les modalités de création de la norme qui lui est inférieure.
+
+
+Toutes les normes n'ont pas la meme puissante et la norme supérieure régit l'application des normes inférieures 
+
+En France: bloc de constitutionnalité > Bloc de conventionnalité > Bloc législatif > Bloc réglementaire
+
+- bloc de constitutionnalité: Constitution de 1958, préambule de 1946, DDHC, charte de l'environment de 2004
+- Bloc de conventionnalité : L'ensemble des conventions et traités internationaux et Européen et le droit dérivé européen
+- Bloc legislatif : Lois organiques, lois ordinaires, ordonnances, codes, il y a en France 76 codes en vigueur. 
+- Bloc réglementaire: Décrets, arrêtés
+
+DADVSI -> Conventionnel
+Code de la propriété intellectuelle -> legislatif 
+RGPD -> conventionnel
+Decret -> réglementaire
+Code pénal -> législatif
+
+Réglement intérieur SUPINFO -> droit privé
+
+## Organisation juridictionnelle 
+
+En France le droit est organisé en deux : 
+1. Le droit privé: gère les relations entre personnes privées (particuliers, entreprises, associations) -> ordre judiciaire
+2. Le droit public: gère les relations entre l'administration (l'Etat, les collectivités) et les cityoens -> ordre administratif
+
+### Ordre judiciaire 
+
+- 1ere instance -> tribunal judiciaire, prud'hommes, tribunal de commerce
+- 2nde instance -> Cour d'appel
+- 3eme instance -> cassation
+
+### Ordre administratif 
+
+- 1ere instance -> tribunal admnistratif
+- 2nde instance -> Cour d'appel
+- 3eme instance -> cassation
+
+### Parcours judiciaire
+
+1. Plainte
+2. Jugement en 1ere instance
+3. Appel
+4. Pourvoi en cassation
+5. Decision de cassation -> rejet de pouvoi ou cassation
+
+### Quelle juridiction 
+
+1. Qui s'oppose à qui ?
+   1.  Deux personnes privées -> ordre judiciaire
+   2. Une personne privée contre l'administration -> ordre administratif
+2. Quelle est la matière 
+   1. Infraction -> pénale 
+
+1. Un salarié conteste son licenciement -> judiciare -> prud'hommes
+2. Un voisin conteste le permis de construire accordé par le maire -> administratif -> tribunal administratif 
+3. Une entreprise ne paie pas la facture d'une autre entreprise -> judiciaire -> tribunal commerce
+4. Un adolescent de 16 ans vole un scooter -> judiciaire -> tribunal judiciare
+5. Un étudiant est refusé dans une université publique -> administratif 
+6. Un particulier n'a jamais reçu un ordinateur payé 800 euros sur un site de vente en ligne -> judiciaire -> tribunal judiciaire
+7. Une entreprise veut contester l'amende que lui a infligée la CNIL -> administratif -> conseil d'état
+8. une personne condamnée par le tribunal correctionel veut contester un jugement -> judiciaire ->  cour d'appel 
+
+## Méthodolie 
+
+Syllogies juridique : raisonnement en 4 étapes
+- Les faits majeure : résumer la situation concrète
+- La question de droit : traduire le probleme factuel en une question juridique générale
+- La regle de droit : identifier la ou les normes applicables
+- L'application
+
+Example vole de téléphone
+1. Jean a volé le téléphone de Pierre
+2. Quelles sont les sanctions encourures pour le delit d evol
+3. Article 311-3 du Code Pénal
+4. L'application
+
+Example: 
+
+1. Jean a insulté une personne dépositaire de l'autorité publique
+2. Quelles sont les sanctions encourures pour avoir insulté un policier
+3. Article 433-5 du Code Pénal qui puni de 7500 euros d'amendes et d'une peine de 3 ans de TIG, or, si c'est à l'occasion de l'exercice de ses missions, la peine est de 1 an d'emprisonnement et de 15 000 euros d'amende
+
+## Droit de l'internet 
+
+### Histoire du droit de la PI 
+
+La propriété intellectuelle est une branche du droit privé conférant des monopoles d’exploitations sur des créations à leurs créateurs.
+
+On peut trouver :
+- Œuvres artistiques : arts plastiques, livres, musique, films…
+- Marques
+- Designs
+- Innovations 
+
+Le doit de propriété intellectuelle peut se décomposer davantage : 
+Un film peut être protégé par le droit des marques pour le titre, droit d'auteur pour le scénario, le doit des dessins et modèles pour les vêtements d'un personnage, le droit des brevets pour un processus de création innovant.
+
+Au Moyen-Age, l'arrivée de l'imprimerie crée une différenciation entre les oeuvres littéraires et les arts vivants (musique sculpture).
+Quel changement a apporté l'imprimerie dans la considération des oeuvres littéraires.
+
+- Rupture technologique
+  - demande au roi de privilège (d'exploitation) -> qui attribue des privilèges aux imprimeurs
+
+naissance de propriété intellecturelle 
+
+Revolution -> abolition des privilèges -> Loi Fondatrice (1793)
+
+Apres l'imprimerie -> l'informatique qui permet la duplication et l'interconnexion à grande echelle des données personneles 
+
+## Histoire du droit de l'internet
+
+Seconde rupture : Le citoyen devient la donnée
+
+Projet Safari -> circa 1970 -> Systeme automatisé pour les Fichiers Administratifs et le Répertoire des Individus
+
+Projet gouvernemental visant à créer une base de données centralisée reliant les fichiers de différentes administrations grâce au numéro de sécurité sociale.
+
+Crise 21 mars 1974 -> SAFARI ou la chasse aux Français - Le Monde
+
+### Réponse à la menace numérique
+
+1978 - Loi informatique et libertés, création de la CNIL
+1981 - Convetion 108, premiere tentative d'harmonisation européenne 
+1995 - Directive 95/46/CE Harmonisation au sein de l'UE pour faciliter les échanges de données.
+2002 - Directive ePrivacy Protection spécifique des communications électroniques (confidentialité, cookies, SPAM)
+2018 - RGPD Le nouveau cadre de référence européen
+
+La loi informatique et libertés
+
+- Grandement vidée de sa substance par le RGPD repris dans les chapitres I et V et Titre II 
+- Fonctionnement de la CNIL
+- Regle spécifiques au numéro RNIPP, chapitre III
+- Traitements pour le compte de l'Etat
+
+Directive de 2002
+
+- Concerne les services de communicatio électronique (FAI, sites internet etc)
+- Confidentiatlié des communications
+  - interdiction d'ecouter, d'intercepter, de stocker, de surveiller les communications 
+  - Cookies (stockage d'informations sans le consentement)
+- SPAM
+- Permet donc une protection contre l'espionnage commercial/privé des communications mais également contre la surveillance de masse des populations (cf décisions de la CJUE en 2018 et directive 2006/24/CE invalidée)
+
+RGPD - Adopté le 27 avril 2016, applicable depuis le 25 mai 2018. 
+
+## Autorités Administratives Indépendantes 
+
+Les trois besoins auquelles elles repondent: 
+1. Impartialité - Garantir l'impartialité des interventions de l'Etat
+2. Expertise  - Permettre une participation de personnes diverses, notammeent des professionels des secteurs controlés
+3. Rapidité - Assurer une intervention rapide et spécialisée
+
+Les 4 pouvoirs :
+
+1. Recommendation - Emettre des avis et des conseils pour guider les pratiques des acteurs d'un secteur
+2. Décision individuelle  - Prendre des décisions ciblées s'appliquant à une entité spécifique
+3. Réglementation
+4. Sanction
+
+
+CNCTR - Commission de controle des techniques de renseignement
+
+Mission 
+Pouvoirs
+Qui 
+Pourquoi créee
+Enjeux pour demain
+
+
+texte - Legifrance
+droit souple - site de la CNIL 
+doctrine - bibliographie, thèse
+texte - Journal officiel de l'Union européenne
+jurisprudence - site du conseil d'état base de jurisprudence
+jurisprudence - EUR-Lex - curia.europa.eu
+
+
+Source international - Conseil de l'Europe
+Source nationale - peuple francais 
+Source UE - Parlement européen
+source nationale - parlement francais 
+source internationale - Etats membres 
+source UE - parlement européen
+
+## Cas pratique
+
+Votre chef de projet veut lancer un site e-commerce avec des coojies publicitaires déposés dès l'arrivé du visiteur, sans lui demander son avis. <Tout le monde fait ça.> Il vous demande une réponse argumentée, source à l'appui.
+
+1. Trouvez deux textes applicables :
+   1. L'article 5(3) de la directive 2002/58/CE modifié en 2009 stipulant : 
+      1. un consentement préalable de l'utilisateur avant le stockage d'informations sur son terminal ou l'accès à des informations déjà stockées sur celui-ci ;
+      2. sauf si ces actions sont strictement nécessaires à la fourniture d'un service de communication en ligne expressément demandé par l'utilisateur ou ont pour finalité exclusive de permettre ou faciliter une communication par voie électronique.
+
+   2. L’article 82 de la loi Informatique et Libertés transpose ces dispositions en droit français.
+      1. La CNIL rappelle que le consentement prévu par ces dispositions renvoie à la définition et aux conditions prévues aux articles 4(11) et 7 du RGPD. Il doit donc être libre, spécifique, éclairé, univoque et l’utilisateur doit être en mesure de le retirer, à tout moment, avec la même simplicité qu’il l’a accordé.
+      2. Afin de rappeler et d’expliciter le droit applicable au dépôt et à la lecture de traceurs dans le terminal de l’utilisateur, la CNIL a adopté le 17 septembre 2020 des lignes directrices, complétées par une recommandation visant notamment à proposer des exemples de modalités pratiques de recueil du consentement.
+
+
+2. Trouvez 1 décision de justice sur le sujet 
+
+CE, 28 janvier 2022, Google LLC et Google Ireland Limited, n° 449209
+
+3. Trouvez 1 document de droit souple et 1 sanction de la CNIL 
+
+Droit souple : https://www.cnil.fr/sites/default/files/atoms/files/lignes_directrices_de_la_cnil_sur_les_cookies_et_autres_traceurs.pdf
+
+Delibération n° 2020-091 du 17 septembre 2020 - CNIL
+
+Sanction : La CNIL a sanctionné Google par la délibération SAN-2020-012 du 7 décembre 2020 : 60 millions d'euros pour Google LLC et 40 millions d'euros pour Google Ireland Limited, soit 100 M€ au total
+
+Classez vos sources dans la hiérarchie des normes:
+
+1. Bloc de conventionnalité
+  1. Article 5(3) de la directive 2002/58/CE (ePrivacy), modifiée en 2009
+  2. Articles 4(11) et 7 du RGPD
+2. Bloc législatif
+  1. Article 82 de la loi Informatique et Libertés
+3. Hors hiérarchie des normes
+  1. Lignes directrices et recommandation de la CNIL du 17 septembre 2020 : droit souple
+  2. Délibération CNIL SAN-2020-012 du 7 décembre 2020 : sanction de la CNIL
+  3. CE, 28 janvier 2022, Google LLC et Google Ireland Limited, n° 449209 : jurisprudence
+
+Les faits: Notre site prévoit de déposer des cookies publicitaires dès l'arrivée du visiteur, sans son accord.
+
+Question de droit : Peut-on déposer des traceurs non essentiels sans le consentement préalable de l'utilisateur ?
+
+Regle de droit : L'article 82 de la loi Informatique et Libertés, qui transpose l'article 5(3) de la directive 2002/58/CE, impose un consentement préalable au sens du RGPD (art. 4(11) et 7) pour tout cookie qui n'est pas strictement nécessaire au service.
+
+Application : Les cookies publicitaires ne sont pas strictement nécessaires, donc le projet est illégal. Google a d'ailleurs été sanctionné de 100 M€ pour les mêmes faits (CNIL, SAN-2020-012, confirmée par CE, 28 janv. 2022, n° 449209).
+
+
+## Le parcours d'une loi 
+
+1. initiative (projet ou proposition)
+2. Commission (examen et amendements dans la commission compétente)
+3. Assemblée 1  (Debat et vote en séance publique)
+4. Assemblée 2 (Meme examen dans l'autre chambre)
+5. Navette (allers-retours jusqu'à un texte identique)
+6. Désaccord (Commission mixte paritaire)
+7. Contrôle (Conseil constitutionnel, s'il est saisi (60 députés ou sénateurs))
+8. Promulgation (Par le Président de la république sous 15 jours)
+9. Publication (Au Journal officiel)
+10. Application (Decret mis en application par le Gouvernement)
+
+## RGPD 
+
+### Contexte
+
+Vous êtes chefs de projet chez DataTour, une start-up tourangelle. Avant de lancer le projet, la DPO vous demande une note : pourquoi le RGPD existe-t-il ? Qu'est ce qui existait avant ? Qu'est ce qui a changé ? Qu'est ce qui fait scandale 
+
+Etape 1 - Les textes d'avant le RGPD
+
+3 textes qui protégeaint avant le RGPD, 1 français et 2 européens (UE et Conseil de l'Europe)
+
+| Text                                                  | Date                                                                                                                                                                                      | Nature                                                                                                                                                                               | Ce qu'il prevoit                                                                                                                                                                                                                                                 | Sa principale limite                                                                                                                                                                                                       |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Loi Informatique et Libertés (loi n° 78-17)           | 6 janvier 1978                                                                                                                                                                            | Loi française (bloc législatif)                                                                                                                                                      | Création de la CNIL ; droits d'accès, de rectification et d'opposition ; déclaration ou autorisation des fichiers avant leur création ; principe de finalité                                                                                                     | Elle ne s'applique qu'en France, et les sanctions sont faibles (la CNIL ne peut infliger d'amendes que depuis 2004, avec un plafond bas)                                                                                   |
+| Convention 108                                        | 28 janvier 1981                                                                                                                                                                           | Traité international du Conseil de l'Europe (hors UE)                                                                                                                                | Premier texte international contraignant : principes de loyauté, de finalité, d'exactitude et de durée de conservation limitée ; protection des données sensibles ; droits des personnes ; encadrement des flux transfrontières                                  | Elle s'adresse aux États : son application dépend de leurs lois nationales et elle n'a ni sanction ni autorité de contrôle propres                                                                                         |
+| Directive 95/46/CE                                    | 24 octobre 1995                                                                                                                                                                           | Directive de l'UE (droit dérivé, adoptée par le Parlement européen et le Conseil)                                                                                                    | Harmonisation au sein de l'UE : bases légales du traitement, droits des personnes, autorité de contrôle indépendante dans chaque État, transferts hors UE seulem                                                                                                 |
+| ent vers des pays offrant une protection « adéquate » | Elle doit être transposée, ce qui a donné des lois nationales différentes (la France ne l'a transposée qu'en 2004). Elle a aussi été pensée avant l'essor d'Internet et des géants du web |
+| Directive 2002/58/CE (ePrivacy)                       | 12 juillet 2002                                                                                                                                                                           | Directive de l'UE (droit dérivé, adoptée par le Parlement européen et le Conseil), modifiée en 2009 et transposée en France notamment à l'art. 82 de la loi Informatique et Libertés | Protection spécifique des communications électroniques : confidentialité des échanges (interdiction d'écouter ou d'intercepter), consentement préalable pour les cookies, interdiction du spam sans accord, encadrement des données de trafic et de localisation | Son champ se limite aux communications électroniques, et comme c'est une directive, chaque État l'a transposée à sa façon. Elle est aussi vieillissante : le règlement ePrivacy censé la remplacer a été abandonné en 2025 |
