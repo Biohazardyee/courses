@@ -507,3 +507,34 @@ Non sensible, Sensible et interdit, Sensible mais autorisé
 | Un avocat utilise le dossier medical de son client pour obtenir une indemnisation en justice           | Sensible mais autorisé (droit en justice)          | Art. 9.1           |
 | Une entreprise impose les empreintes digitales pour acceder à la cantine, sans alternative             | Sensible et interdit                               | Art. 9.1           |
 | un institut de recherche étudie des données de santé pseudonymisées, avec garanties                    | Sensible mais autorisé (recherche scientifique)    | Art. 9.1           |
+
+
+Arbre de décision : quel traitement pour une donnée ?
+
+```mermaid
+flowchart TD
+    A["Donnée à traiter"] --> B{"Personne identifiable ?<br/>(art. 4.1)"}
+    B -- Non --> X1["Hors RGPD"]
+    B -- Oui --> C{"Traitement automatisé<br/>ou fichier structuré ?<br/>(art. 2.1)"}
+    C -- Non --> X2["Hors RGPD"]
+    C -- Oui --> D{"Lien avec l'UE ?<br/>établissement (art. 3.1)<br/>ou ciblage (art. 3.2)"}
+    D -- Non --> X3["Hors RGPD"]
+    D -- Oui --> E{"Donnée sensible ?<br/>(art. 9.1)"}
+    E -- Non --> F["Base légale suffisante<br/>(art. 6)"]
+    E -- Oui --> G{"Exception prévue<br/>à l'art. 9.2 ?"}
+    G -- Non --> X4["Traitement interdit"]
+    G -- Oui --> H["Traitement autorisé<br/>exception 9.2 + base légale art. 6"]
+```
+
+
+
+| Traitement | Base légale | Article | Sensible ? | Action |
+| ---------- | ----------- | ------- | ---------- | ------ |
+|            |             |         |            |        |
+|            |             |         |            |        |
+|            |             |         |            |        |
+|            |             |         |            |        |
+|            |             |         |            |        |
+|            |             |         |            |        |
+|            |             |         |            |        |
+|            |             |         |            |        |
