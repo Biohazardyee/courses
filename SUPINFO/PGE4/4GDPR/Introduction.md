@@ -441,3 +441,69 @@ Si votre entreprise est hors UE, le RGPD s'applique si vous traitez les données
 | Aéroport de Paris propose sa newsletter à un Australien qui se connecte au Wi-Fi à Roissy          | **RGPD : établissement**. ADP est établi en France, et la nationalité de la personne n'a aucune importance                       | Art. 3.1 + considérant 14     |
 | Un site indien, hébergé sur un serveur à Strasbourg, vend à un client au Brésil                    | **Hors RGPD : client hors UE**. Un serveur n'est pas un « établissement » du responsable, et le site ne cible personne dans l'UE | Art. 3.1 et 3.2 *a contrario* |
 
+## Bases légales
+
+Les 6 bases légales - Article 6
+
+- Consentement : la personne a donné son accord clair et explicite pour une finalité précise (libre, éclairé, univoque, spécifique)
+- Contrat : le traitement est nécessaire à l'éxecution d'un contrat avec la personne (ex: traiter une adresse de livraison)
+- Obligation légale : la loi vous impose ce traitement (ex conserver les factures pendant 10 ans)
+- Intérêts vitaux : le traitement est nécessaire pour sauver la vie d'une personne
+- Mission d'intérêt public : le traitement est nécessaire à l'exécution d'une mission d'intérêt public (concerne surtout les organismes publics)
+- Intérêt légitime : le traitement est nécessaire aux fins des intérets légitimes de votre organisme, à condition de ne pas porter atteinte aux droits et libertés des personnes.
+
+
+| Traitement                                                                                 | Base                       | Article |
+| ------------------------------------------------------------------------------------------ | -------------------------- | ------- |
+| Un employeur conserve les fiches de paie de ses salariés                                   | Obligation légale          | 6       |
+| Un site de e-commerce utilise l'adresse du client pour livrer sa commande                  | Contrat                    | 6       |
+| Un salon de coiffure publie la photo d'une cliente sur Instagram                           | Consentement               | 6       |
+| Un assureur garde les dossiers clients 5 ans après la fin du contrat comme la loi l'impose | Obligation légale          | 6       |
+| Un urgentiste consulte le dossier d'un patient arrivé inconscient                          | Intéret vitaux             | 6       |
+| Une mairie gère les inscriptions à la cantine scolaire                                     | Mission d'intéret public   | 6       |
+| Une entreprise filme ses entrepots pour lutter contre les vols                             | Mission d'interet légitime | 6       |
+| Une boutique envoie sa newletter à des prospects qui ne sont pas des clients               | Consentement               | 6       |
+| Une banque vérifie l'identite d'un nouveau client                                          | obligation légale          | 6       |
+| Une salle de sport utilise les coordonnées de ses adhérents pour gérer leur abonnement     | Contrat                    | 6       |
+| Un site marchand analyse les paiements pour détecter la fraude à la carte                  | Interet legitime           | 6       |
+| Une appli de rencontre veut utiliser les photos de profil dans sa campagne publicitaire    | Consentement               | 6       |
+
+Les 4 conditions d'un accord valide :
+1. Demontrable : vous devez etre en mesure de prouver que la personne a consenti. Conservez une preuve (log, timestamp, version des CGU)
+2. Distinct et clair : La demande de consentement doit être présentée de manière distincte, compréhensible et accessible en des termes simples. Pas de jargon juridique noyé dans les conditions générales
+3. Rétractable facilement : La personne a le droit de retirer son consentement à tout moment. Le processus de retrait doit etre aussi simple que celui du don.
+4. Libre : le consentement n'est pas libre si l'exécution d'un contrat ou la fourniture d'un service est subordonnée à un consentement non nécessaire à ce service.
+
+## Données sensibles 
+
+Données sensible : origine raciale ou technique, données génétiques, opinions politiques, données biométriques
+
+Les 10 exceptions : 
+
+- Consentement explicite: la personne a donné son consentement explicite pour des finalités spécifiques
+- Droit du travail et de la protection sociale
+- Interets vitaux
+- Organismes à but non lucratif : traitement par une fondation/association concernant ses propres membres
+- Données rendues publiques : le traitement porte sur des données que la personne a rendu publique
+- Action en justice
+- Intérêt public important
+- Médecine préventive et du travail
+- Santé publique
+- Archivage et recherche
+
+Non sensible, Sensible et interdit, Sensible mais autorisé
+
+| Situation                                                                                              | réponse                                            | Article            |
+| ------------------------------------------------------------------------------------------------------ | -------------------------------------------------- | ------------------ |
+| Le numéro de securité sociale d'un client, dans son dossier                                            | Non sensible                                       | Art. 87 RGPD       |
+| Une photo d'identité simple, jointe au dossier client                                                  | Non sensible                                       | Art. 4.14          |
+| Une attestation de maladie chronique, que le client remet avec son accord écrit pour son assurance vie | Sensible mais autoridé (protection sociale)        | Art. 9.1           |
+| La reconnaissance faciale pour déverrouiller une appli bancaire, acceptée par l'utilisateur            | Sensible mais autorisé (consentement)              | Art. 4.14 Art. 9.1 |
+| Un recruteur classe les CV selon les opinions politiques supposées des candidats                       | Sensible et interdit                               | Art. 9.1           |
+| Un hopital tient les dossiers médicaux de ses patients                                                 | Sensible mais autorisé (santé publique)            | Art. 9.1           |
+| Un syndicat tient le fichier de ses adhérents                                                          | Sensible mais autorisé (organisme syndical)        | Art. 9.1           |
+| Une appli utilise la géolocalisation (visite régulières dans une mosquée) pour cibler sa publicité     | Sensible et interdit                               | Art. 9.1           |
+| Un candidat aux élections affiche lui même son parti sur son site public un journalise le cite         | Sensible mais autorisé (données rendues publiques) | Art. 9.1           |
+| Un avocat utilise le dossier medical de son client pour obtenir une indemnisation en justice           | Sensible mais autorisé (droit en justice)          | Art. 9.1           |
+| Une entreprise impose les empreintes digitales pour acceder à la cantine, sans alternative             | Sensible et interdit                               | Art. 9.1           |
+| un institut de recherche étudie des données de santé pseudonymisées, avec garanties                    | Sensible mais autorisé (recherche scientifique)    | Art. 9.1           |
